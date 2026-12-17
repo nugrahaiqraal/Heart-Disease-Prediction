@@ -59,17 +59,9 @@ Lainnya:
 6. Open source dan mudah dikembangkan
 
 
-## Kekurangan dan Bug
+## Kekurangan
 
 1. Dataset terbatas (918 sampel) - Warning
-2. Tidak ada validasi input - Warning
-3. Tidak ada autentikasi - Warning
-4. Hanya binary classification - Warning
-5. Model statis (tidak belajar dari data baru) - Warning
-6. Tidak ada dark mode - Warning
-7. Tidak ada fitur download hasil - Warning
-8. Error handling minim - Bug
-
 
 ## Dataset
 
